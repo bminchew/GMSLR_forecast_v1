@@ -39,6 +39,7 @@
 \author[2]{Andreas Gros}
 \author[2]{Brian White}
 \author[2]{Lucas Johnson}
+\author[1]{Alex Hager}
 \author[4,2]{Timothy Bartholomaus}
 \affil[1]{Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA}
 \affil[2]{Ar\^ete Glacier Initiative, USA}
@@ -128,168 +129,6 @@ Projections & IPCC AR6 FACTS & 2020--2150 & Comparison & Garner et~al.~\citeyear
 \end{landscape}
 
 \FloatBarrier
-\subsection{Variables and parameters}
-\label{s:variables}
-
-Table~\ref{tab:variables} lists every symbol that appears in the main text, and a few used in this supplement, with a plain-language description, the value where one is assigned, units, and the source of any assigned value. Other symbols used only in this supplement are defined where they appear and are not listed here.
-
-\begingroup
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{longtable}{@{}l p{0.29\linewidth} p{0.18\linewidth} p{0.15\linewidth} p{0.17\linewidth}@{}}
-\caption{\textbf{Symbols used in the main text.} The value column gives the value of parameters that are assigned rather than inferred. Quantities we calibrate are marked \emph{calibrated} and their posterior medians and 90\% credible intervals are reported in the main text. Model variables that carry no single value are marked with a dash. Where one symbol carries more than one meaning, each meaning is listed separately and its context named. SLE denotes sea-level equivalent.}
-\label{tab:variables}\\
-\toprule
-Symbol & Description & Value & Units & Source \\
-\midrule
-\endfirsthead
-\multicolumn{5}{@{}l}{\textit{Table~\thetable\ continued from previous page.}}\\
-\toprule
-Symbol & Description & Value & Units & Source \\
-\midrule
-\endhead
-\midrule
-\multicolumn{5}{r@{}}{\textit{Continued on next page.}}\\
-\endfoot
-\bottomrule
-\endlastfoot
-
-\multicolumn{5}{@{}l}{\textbf{General}}\\
-$t$ & Time & --- & yr & --- \\
-$T$ & Global mean surface temperature (GMST) anomaly, relative to 1995--2005 in every model equation (scenario warming levels are relative to 1850--1900) & --- & $^\circ$C & \citet{Rohde2020} \\
-$t_0$ & Study baseline year, to which cumulative contributions are referenced in the component models & 2000 & yr & --- \\
-$t_{\mathrm{f}}$ & Forecast origin, the most recent year of satellite altimetry in the blended forecast & 2025 & yr & --- \\
-$i$ & Index over observations, outlet glaciers, or Monte Carlo samples & --- & --- & --- \\
-$z$ & Depth below the sea surface & --- & m & --- \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Greenland Ice Sheet discharge}}\\
-$D$ & Greenland solid-ice discharge, in sea-level equivalent & --- & mm\,SLE\,yr$^{-1}$ & --- \\
-$H_{\mathrm{D}}$ & Cumulative Greenland discharge contribution to GMSL & --- & mm\,SLE & --- \\
-$\gamma$ & Sensitivity of discharge to subsurface ocean temperature & calibrated & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
-$r_0$ & Background discharge rate at the baseline ocean temperature & calibrated & mm\,SLE\,yr$^{-1}$ & this study \\
-$\delta$ & Lag between ocean warming and the discharge response & 6, selected by BIC & yr & this study \\
-$T_{\mathrm{ocean}}$ & Subsurface ocean temperature anomaly, 200--500\,m, in Greenland's peripheral waters & --- & $^\circ$C & \citet{Good2013} \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Dimensional scaling for $\gamma$}}\\
-$\widetilde{\gamma}$ & Order-of-magnitude estimate of $\gamma$ from the scaling argument & 0.05--1.5 & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
-$\Delta\dot{m}_i$ & Submarine melt rate of outlet glacier $i$ & --- & m\,yr$^{-1}$ & --- \\
-$\kappa_i$ & Melt sensitivity to ocean thermal forcing, averaged over the calving face & 36--104, geometric mean 61 & m\,yr$^{-1}$ $^\circ$C$^{-1}$ & \citet{Xu2013,Rignot2016,Slater2022,Wood2021} \\
-$\mu_i$ & Ratio of the total ice-flux perturbation to the direct submarine melt flux & 3--10 & --- & \citet{Enderlin2013,Wood2021} \\
-$A_{\mathrm{f},i}$ & Submerged calving-front area of outlet glacier $i$ & 0.9--2.7 & km$^2$ & \citet{Rignot2016} \\
-$\Delta\dot{Q}_i$ & Ice-flux perturbation from outlet glacier $i$ & --- & Gt\,yr$^{-1}$ & --- \\
-$N$ & Number of marine-terminating outlet glaciers resolved in the record & 219 & --- & \citet{Mouginot2019} \\
-$\rho_{\mathrm{ice}}$ & Density of ice & 900 & kg\,m$^{-3}$ & --- \\
-$\rho_{\mathrm{fw}}$ & Density of freshwater & 1000 & kg\,m$^{-3}$ & --- \\
-$A_{\mathrm{ocean}}$ & Global ocean area, setting the convention 1\,mm\,SLE $=362.5$\,Gt & $3.625\times10^{14}$ & m$^2$ & --- \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Thermosteric two-layer model}}\\
-$H_{\mathrm{u}}$ & Steric height of the upper ocean layer & --- & mm & --- \\
-$H_{\mathrm{ud}}$ & Steric height of the upper 2000\,m & --- & mm & --- \\
-$H_{\mathrm{full}}$ & Full-depth thermosteric contribution to GMSL & --- & mm & --- \\
-$\alpha_{\mathrm{sw}}$ & Thermal expansion coefficient of seawater & --- & $^\circ$C$^{-1}$ & --- \\
-$\alpha'_{\mathrm{sw}}$ & Derivative of $\alpha_{\mathrm{sw}}$ with respect to temperature & --- & $^\circ$C$^{-2}$ & --- \\
-$\Delta\theta$ & Ocean temperature anomaly profile & --- & $^\circ$C & --- \\
-$\varphi$ & Dimensionless shape factor of the temperature anomaly profile & --- & --- & --- \\
-$h_{\mathrm{u}}$ & Thickness of the upper layer & 700 & m & --- \\
-$h_{\mathrm{d}}$ & Depth of the bottom of the deep layer & 2000 & m & --- \\
-$S_{\mathrm{u}}$ & Thermal state of the upper layer, the amplitude of its temperature anomaly & --- & $^\circ$C & --- \\
-$S_{\mathrm{d}}$ & Thermal state of the deep layer & --- & $^\circ$C & --- \\
-$a_{\mathrm{u}}$ & Quadratic expansion coefficient of the upper layer, $\kappa_{\mathrm{sw}}b_{\mathrm{u}}^2$ & derived & mm\,$^\circ$C$^{-2}$ & this study \\
-$\kappa_{\mathrm{sw}}$ & Equation-of-state coefficient tying $a_{\mathrm{u}}$ to $b_{\mathrm{u}}$, from TEOS-10 and EN4 & 0.265 & m$^{-1}$ & \citet{IOC2010,Good2013} \\
-$g$ & Shape of the upper-layer anomaly profile, $\varphi = A\,g$, uniform over 0--700\,m & --- & --- & --- \\
-$b_{\mathrm{u}}$ & Linear expansion coefficient of the upper layer & calibrated & mm\,$^\circ$C$^{-1}$ & this study \\
-$b_{\mathrm{d}}$ & Linear expansion coefficient of the deep layer & calibrated & mm\,$^\circ$C$^{-1}$ & this study \\
-$\tau_{\mathrm{u}}$ & Relaxation time of the upper layer toward GMST & calibrated & yr & this study \\
-$\tau_{\mathrm{d}}$ & Relaxation time of the deep layer toward the upper layer & calibrated & yr & this study \\
-$F_{\mathrm{v}}$ & Volcanic effective radiative forcing, zero after 2024 & --- & W\,m$^{-2}$ & \citet{Forster2025} \\
-$k_{\mathrm{v}}$ & Coefficient of the volcanic term, $m_{\mathrm{v}}c_{\mathrm{v}}/b_{\mathrm{u}}$ & derived & $^\circ$C\,yr$^{-1}$ per W\,m$^{-2}$ & this study \\
-$c_{\mathrm{v}}$ & 0--700\,m thermosteric rise per W\,m$^{-2}$ of forcing over the ocean for one year & 1.57 & mm per W\,m$^{-2}$\,yr & \citet{Levitus2012} \\
-$m_{\mathrm{v}}$ & Multiplier of the volcanic term & calibrated & --- & this study \\
-$\dot{H}_{\mathrm{b}}$ & Rate of steric expansion below 2000\,m, adopted rather than calibrated & $0.12\pm0.04$ & mm\,yr$^{-1}$ & \citet{Desbruyeres2016} \\
-$t_{\mathrm{ref}}$ & Reference year for the below-2000\,m term & 2000 & yr & --- \\
-$\sigma_{\mathrm{extra,u}}$, $\sigma_{\mathrm{extra,d}}$ & Noise terms absorbing misfit beyond the reported observational error, 0--700\,m and 700--2000\,m & calibrated & mm & this study \\
-$\rho$ & First-order autoregressive coefficient of the noise terms, shared by both records & calibrated & --- & this study \\
-$\boldsymbol{\phi}$ & Vector of the eight sampled thermosteric parameters & --- & --- & --- \\
-$\mathcal{J}$ & Objective function, twice the negative log-posterior up to a constant & --- & --- & --- \\
-$\mathbf{r}_j$ & Residuals between the demeaned model and record $j$ ($j = \mathrm{u}$: 0--700\,m; $j = \mathrm{d}$: 700--2000\,m) & --- & mm & --- \\
-$\sigma_{j,i}$ & Observational error of point $i$ of record $j$, formal and structural & --- & mm & --- \\
-$\mathbf{C}_j$, $\mathbf{R}_j$ & Residual covariance of record $j$ and the autoregressive correlation of its noise term & --- & mm$^2$, --- & --- \\
-$\mu_{\tau_{\mathrm{u}}}$ & Mean of the normal prior on $\ln\tau_{\mathrm{u}}$ & $\ln 8$ & $\ln$(yr) & \citet{Geoffroy2013} \\
-$s_{\tau_{\mathrm{u}}}$ & Standard deviation of the normal prior on $\ln\tau_{\mathrm{u}}$ & 0.5 & --- & \citet{Geoffroy2013} \\
-$\mu_{\tau_{\mathrm{d}}}$ & Mean of the normal prior on $\ln\tau_{\mathrm{d}}$, from the 16 CMIP5 models & $\ln 133$ & $\ln$(yr) & \citet{Geoffroy2013} \\
-$s_{\tau_{\mathrm{d}}}$ & Standard deviation of the normal prior on $\ln\tau_{\mathrm{d}}$ & 0.47 & --- & \citet{Geoffroy2013} \\
-$s_{m}$ & Standard deviation of the normal prior on $m_{\mathrm{v}}$, mean 1 & 0.19 & --- & \citet{Forster2021,Fox-Kemper2021} \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Glaciers}}\\
-$H_{\mathrm{gl}}$ & Cumulative glacier contribution to GMSL & --- & mm & --- \\
-$b_{\mathrm{gl}}$ & Sensitivity of the glacier loss rate to warming & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, prior from \citet{Rounce2023} \\
-$c_{\mathrm{gl}}$ & Glacier loss rate at the 1995--2005 mean GMST & $-b_{\mathrm{gl}}T_{\mathrm{gl,eq}}$ & mm\,yr$^{-1}$ & this study \\
-$T_{\mathrm{gl,eq}}$ & GMST at which the glacier loss rate is zero (1850 balance), relative to 1995--2005 & calibrated, prior $\mathcal{N}(-0.86,\,0.15^2)$ & $^\circ$C & \citet{Roe2021}, this study \\
-$H_{\mathrm{gl},0}$ & Glacier level at the baseline year & calibrated & mm & this study \\
-$\varepsilon_{\mathrm{gl}}$ & Residual of the glacier fit & --- & mm & --- \\
-$\sigma_{\mathrm{gl,extra}}$ & Model-inadequacy term added in quadrature to the annual GlaMBIE uncertainty & calibrated & mm\,yr$^{-1}$ & this study \\
-$\Sigma_{\mathrm{gl}}$ & Covariance matrix of the cumulative glacier record & --- & mm$^2$ & \citet{GlaMBIE2025} \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Antarctic Peninsula}}\\
-$\dot{H}_{\mathrm{p}}$ & Rate of the Antarctic Peninsula contribution & --- & mm\,yr$^{-1}$ & --- \\
-$a_{\mathrm{p}}$ & Quadratic sensitivity to warming, set to zero (Section~\ref{s:skill_metrics}) & 0 & mm\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study \\
-$b_{\mathrm{p}}$ & Sensitivity of the Peninsula rate to warming & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
-$c_{\mathrm{p}}$ & Peninsula rate at the 1995--2005 mean GMST & calibrated & mm\,yr$^{-1}$ & this study \\
-$H_{\mathrm{p},0}$ & Peninsula level at the first year of the record (1979) & calibrated & mm & this study \\
-$\sigma_{\mathrm{p,extra}}$ & Model-inadequacy term for annual scatter beyond the reported uncertainty & calibrated & mm\,yr$^{-1}$ & this study \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{East Antarctic Ice Sheet}}\\
-$b_{\mathrm{e}}$ & Sensitivity of the EAIS rate to warming, fitted as a check and not used in the forecast & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, prior from \citet{Frieler2015,Ligtenberg2013} \\
-$c_{\mathrm{e}}$ & EAIS rate at the 1995--2005 mean GMST & calibrated & mm\,yr$^{-1}$ & this study \\
-$H_{\mathrm{e},0}$ & EAIS level at the first year of the record & calibrated & mm & this study \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{West Antarctic Ice Sheet}}\\
-$a_{\mathrm{w}}$ & Acceleration of WAIS mass loss in the quadratic-in-time fit & calibrated & mm\,yr$^{-2}$ & this study \\
-$p(\mathrm{S1})$ & Probability assigned to WAIS Scenario 1, the control variable of the scenario mixture & 0.90 slow, 0.10 fast & --- & this study \\
-$\lambda$ & Shape parameter of the skew-normal S2 distribution in log space & 3 & --- & this study, motivated by \citet{Robel2019} \\
-$\beta$ & Exponent of the power law in time followed by the S2 trajectory & median 2, lognormal with log-sd 0.3 & --- & this study \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Surface mass balance}}\\
-$\dot{H}_{\mathrm{smb}}$ & Surface mass balance rate. For Greenland it is expressed as a contribution to sea-level rise & --- & Gt\,yr$^{-1}$ (EAIS), mm\,SLE\,yr$^{-1}$ (Greenland) & --- \\
-$a_{\mathrm{gris}}$ & Quadratic sensitivity of the Greenland SMB contribution to warming & fitted to MAR for each of seven GCMs (Fig.~\ref{fig:greenland_smb_fit}) & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study, from MARv3.12 \\
-$b_{\mathrm{gris}}$ & Linear sensitivity of the Greenland SMB contribution to warming & fitted to MAR for each of seven GCMs (Fig.~\ref{fig:greenland_smb_fit}) & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, from MARv3.12 \\
-$c_{\mathrm{gris}}$ & Greenland SMB contribution at zero GMST anomaly, fitted with the drift state & $-1.06$ [$-1.41$, $-0.75$] & mm\,SLE\,yr$^{-1}$ & this study, from \citet{Mouginot2019} \\
-$s$ & Drift state, the slowly varying departure of observed SMB from the emulator & fitted & Gt\,yr$^{-1}$ & this study, from \citet{Mouginot2019} \\
-$\tau_{\mathrm{s}}$ & Relaxation timescale of the drift state, set by a lognormal prior with 90\% range 5--25~yr & 12 [6, 26] & yr & this study \\
-$\sigma_s$ & Standard deviation of the drift state & 108 [60, 186] & Gt\,yr$^{-1}$ & this study \\
-$\sigma_\varepsilon$ & Standard deviation of year-to-year weather in Greenland SMB & 50 [10, 80] & Gt\,yr$^{-1}$ & this study \\
-$\epsilon_{\mathrm{fb}}$ & Fractional SMB--elevation feedback at the reference simulation, with negative draws set to zero & $0.08 \pm 0.05$ & --- & \citet{Fettweis2013} \\
-$C_T$ & Linear sensitivity of EAIS SMB to GMST, positive for mass gain by accumulation & $60\pm20$ & Gt\,yr$^{-1}$ $^\circ$C$^{-1}$ & \citet{Frieler2015,Ligtenberg2013} \\
-$C_{T^2}$ & Quadratic sensitivity of EAIS SMB, set to zero & 0 & Gt\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study \\
-$\dot{M}_0$ & Baseline EAIS SMB, set to zero because IMBIE-3 shows EAIS near balance & 0 & Gt\,yr$^{-1}$ & \citet{Otosaka2026} \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Greenland temperature chain}}\\
-$T_{\mathrm{surface}}^{\mathrm{Gr}}$ & Greenland regional surface temperature anomaly, averaged over the Berkeley Earth land cells in Greenland & --- & $^\circ$C & \citet{Rohde2020} \\
-$\xi$ & Gain of the surface-to-ocean transfer function, the ratio of slow changes in subsurface ocean temperature to slow changes in Greenland surface temperature & fitted, 0.30 [0.16, 0.55] & --- & this study \\
-$\chi$ & Intercept of the surface-to-ocean transfer function & fitted, 0.05 [$-0.08$, 0.26] & $^\circ$C & this study \\
-$\tau_{\mathrm{go}}$ & Response time of the subsurface ocean in the transfer function, weighted by likelihood over whole years from 1 to 20 & fitted, 5 [3, 16] & yr & this study \\
-$\varepsilon_{\mathrm{go}}$ & Zero-mean residual of the transfer function & --- & $^\circ$C & --- \\
-$AA$ & Arctic amplification factor, the ratio of Greenland to global warming, used to convert GMST to Greenland regional temperature for the discharge model & $2.5\pm0.5$ & --- & \citet{Rantanen2022} \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Forecast construction}}\\
-$\dot{H}_{\mathrm{forecast}}$ & Blended forecast rate of GMSL rise & --- & mm\,yr$^{-1}$ & --- \\
-$H_{\mathrm{forecast}}$ & Forecast GMSL level & --- & mm & --- \\
-$\dot{H}_{\mathrm{obs}}$ & Rate from the satellite-era quadratic fit to altimetry & --- & mm\,yr$^{-1}$ & \citet{Hamlington2024,Nerem2022} \\
-$\dot{H}_{\mathrm{comp}}$ & Rate of the summed calibrated components & --- & mm\,yr$^{-1}$ & --- \\
-$H_k$ & Ensemble of cumulative contributions of component $k$ & --- & mm & --- \\
-$w$ & Weight blending the observed and component rates & --- & --- & --- \\
-$\Theta$ & Standard logistic function & --- & --- & --- \\
-$t_{\mathrm{r}}$ & Midpoint year of the blend transition & 2035 forecast, 2015 hindcast & yr & this study \\
-$\tau_{\mathrm{r}}$ & Width of the blend transition & 5 & yr & this study \\
-\midrule
-\multicolumn{5}{@{}l}{\textbf{Diagnostics}}\\
-$\dot{H}$ & Rate of GMSL rise & --- & mm\,yr$^{-1}$ & --- \\
-$\alpha$ & Transient sensitivity of the rate of GMSL rise to warming, $d\dot{H}/dT$ & --- & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & --- \\
-$R^2$ & Coefficient of determination & --- & --- & --- \\
-$\chi^2/\mathrm{dof}$ & Reduced chi-square, the error-weighted sum of squared residuals per degree of freedom & --- & --- & --- \\
-\end{longtable}
-\endgroup
-
 \subsection{Component model posteriors}
 \label{s:component_posteriors}
 
@@ -589,6 +428,169 @@ where $r = 0.03$ is the real discount rate and $n = 75$\,yr is the planning hori
 \subsection{Flood damages}
 
 Flood damages are computed from the estimates of Jevrejeva et~al.~\citeyearpar{Jevrejeva2018}, which relate GMSL rise to annual global flood costs without further adaptation, based on estimated asset exposure. We interpolate linearly between six points. Four are values stated in their text, \$10.2, 11.7, 14.3, and 27.0\,T/yr at 0.52, 0.63, 0.86, and 1.80~m of rise. One is zero cost at zero rise. The sixth, \$2.5\,T/yr at 0.20~m, is read from their Fig.~4a, where the curves for their 1.5 $^\circ$C, 2 $^\circ$C, and RCP8.5 median scenarios pass through \$2.3--2.7\,T/yr at that level of rise. Beyond 1.80~m we extrapolate linearly using the slope of the final segment, \$13.5\,T/yr per meter.
+
+\FloatBarrier
+\section{Symbols}
+\label{s:variables}
+
+Table~\ref{tab:variables} lists every symbol that appears in the main text, and a few used in this supplement, with a plain-language description, the value where one is assigned, units, and the source of any assigned value. Other symbols used only in this supplement are defined where they appear and are not listed here.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}l p{0.29\linewidth} p{0.18\linewidth} p{0.15\linewidth} p{0.17\linewidth}@{}}
+\caption{\textbf{Symbols used in the main text.} The value column gives the value of parameters that are assigned rather than inferred. Quantities we calibrate are marked \emph{calibrated} and their posterior medians and 90\% credible intervals are reported in the main text. Model variables that carry no single value are marked with a dash. Where one symbol carries more than one meaning, each meaning is listed separately and its context named. SLE denotes sea-level equivalent.}
+\label{tab:variables}\\
+\toprule
+Symbol & Description & Value & Units & Source \\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\textit{Table~\thetable\ continued from previous page.}}\\
+\toprule
+Symbol & Description & Value & Units & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\textit{Continued on next page.}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+
+\multicolumn{5}{@{}l}{\textbf{General}}\\
+$t$ & Time & --- & yr & --- \\
+$T$ & Global mean surface temperature (GMST) anomaly, relative to 1995--2005 in every model equation (scenario warming levels are relative to 1850--1900) & --- & $^\circ$C & \citet{Rohde2020} \\
+$t_0$ & Study baseline year, to which cumulative contributions are referenced in the component models & 2000 & yr & --- \\
+$t_{\mathrm{f}}$ & Forecast origin, the most recent year of satellite altimetry in the blended forecast & 2025 & yr & --- \\
+$i$ & Index over observations, outlet glaciers, or Monte Carlo samples & --- & --- & --- \\
+$z$ & Depth below the sea surface & --- & m & --- \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Greenland Ice Sheet discharge}}\\
+$D$ & Greenland solid-ice discharge, in sea-level equivalent & --- & mm\,SLE\,yr$^{-1}$ & --- \\
+$H_{\mathrm{D}}$ & Cumulative Greenland discharge contribution to GMSL & --- & mm\,SLE & --- \\
+$\gamma$ & Sensitivity of discharge to subsurface ocean temperature & calibrated & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
+$r_0$ & Background discharge rate at the baseline ocean temperature & calibrated & mm\,SLE\,yr$^{-1}$ & this study \\
+$\delta$ & Lag between ocean warming and the discharge response & 6, selected by BIC & yr & this study \\
+$T_{\mathrm{ocean}}$ & Subsurface ocean temperature anomaly, 200--500\,m, in Greenland's peripheral waters & --- & $^\circ$C & \citet{Good2013} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Dimensional scaling for $\gamma$}}\\
+$\widetilde{\gamma}$ & Order-of-magnitude estimate of $\gamma$ from the scaling argument & 0.05--1.5 & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
+$\Delta\dot{m}_i$ & Submarine melt rate of outlet glacier $i$ & --- & m\,yr$^{-1}$ & --- \\
+$\kappa_i$ & Melt sensitivity to ocean thermal forcing, averaged over the calving face & 36--104, geometric mean 61 & m\,yr$^{-1}$ $^\circ$C$^{-1}$ & \citet{Xu2013,Rignot2016,Slater2022,Wood2021} \\
+$\mu_i$ & Ratio of the total ice-flux perturbation to the direct submarine melt flux & 3--10 & --- & \citet{Enderlin2013,Wood2021} \\
+$A_{\mathrm{f},i}$ & Submerged calving-front area of outlet glacier $i$ & 0.9--2.7 & km$^2$ & \citet{Rignot2016} \\
+$\Delta\dot{Q}_i$ & Ice-flux perturbation from outlet glacier $i$ & --- & Gt\,yr$^{-1}$ & --- \\
+$N$ & Number of marine-terminating outlet glaciers resolved in the record & 219 & --- & \citet{Mouginot2019} \\
+$\rho_{\mathrm{ice}}$ & Density of ice & 900 & kg\,m$^{-3}$ & --- \\
+$\rho_{\mathrm{fw}}$ & Density of freshwater & 1000 & kg\,m$^{-3}$ & --- \\
+$A_{\mathrm{ocean}}$ & Global ocean area, setting the convention 1\,mm\,SLE $=362.5$\,Gt & $3.625\times10^{14}$ & m$^2$ & --- \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Thermosteric two-layer model}}\\
+$H_{\mathrm{u}}$ & Steric height of the upper ocean layer & --- & mm & --- \\
+$H_{\mathrm{ud}}$ & Steric height of the upper 2000\,m & --- & mm & --- \\
+$H_{\mathrm{full}}$ & Full-depth thermosteric contribution to GMSL & --- & mm & --- \\
+$\alpha_{\mathrm{sw}}$ & Thermal expansion coefficient of seawater & --- & $^\circ$C$^{-1}$ & --- \\
+$\alpha'_{\mathrm{sw}}$ & Derivative of $\alpha_{\mathrm{sw}}$ with respect to temperature & --- & $^\circ$C$^{-2}$ & --- \\
+$\Delta\theta$ & Ocean temperature anomaly profile & --- & $^\circ$C & --- \\
+$\varphi$ & Dimensionless shape factor of the temperature anomaly profile & --- & --- & --- \\
+$h_{\mathrm{u}}$ & Thickness of the upper layer & 700 & m & --- \\
+$h_{\mathrm{d}}$ & Depth of the bottom of the deep layer & 2000 & m & --- \\
+$S_{\mathrm{u}}$ & Thermal state of the upper layer, the amplitude of its temperature anomaly & --- & $^\circ$C & --- \\
+$S_{\mathrm{d}}$ & Thermal state of the deep layer & --- & $^\circ$C & --- \\
+$a_{\mathrm{u}}$ & Quadratic expansion coefficient of the upper layer, $\kappa_{\mathrm{sw}}b_{\mathrm{u}}^2$ & derived & mm\,$^\circ$C$^{-2}$ & this study \\
+$\kappa_{\mathrm{sw}}$ & Equation-of-state coefficient tying $a_{\mathrm{u}}$ to $b_{\mathrm{u}}$, from TEOS-10 and EN4 & 0.265 & m$^{-1}$ & \citet{IOC2010,Good2013} \\
+$g$ & Shape of the upper-layer anomaly profile, $\varphi = A\,g$, uniform over 0--700\,m & --- & --- & --- \\
+$b_{\mathrm{u}}$ & Linear expansion coefficient of the upper layer & calibrated & mm\,$^\circ$C$^{-1}$ & this study \\
+$b_{\mathrm{d}}$ & Linear expansion coefficient of the deep layer & calibrated & mm\,$^\circ$C$^{-1}$ & this study \\
+$\tau_{\mathrm{u}}$ & Relaxation time of the upper layer toward GMST & calibrated & yr & this study \\
+$\tau_{\mathrm{d}}$ & Relaxation time of the deep layer toward the upper layer & calibrated & yr & this study \\
+$F_{\mathrm{v}}$ & Volcanic effective radiative forcing, zero after 2024 & --- & W\,m$^{-2}$ & \citet{Forster2025} \\
+$k_{\mathrm{v}}$ & Coefficient of the volcanic term, $m_{\mathrm{v}}c_{\mathrm{v}}/b_{\mathrm{u}}$ & derived & $^\circ$C\,yr$^{-1}$ per W\,m$^{-2}$ & this study \\
+$c_{\mathrm{v}}$ & 0--700\,m thermosteric rise per W\,m$^{-2}$ of forcing over the ocean for one year & 1.57 & mm per W\,m$^{-2}$\,yr & \citet{Levitus2012} \\
+$m_{\mathrm{v}}$ & Multiplier of the volcanic term & calibrated & --- & this study \\
+$\dot{H}_{\mathrm{b}}$ & Rate of steric expansion below 2000\,m, adopted rather than calibrated & $0.12\pm0.04$ & mm\,yr$^{-1}$ & \citet{Desbruyeres2016} \\
+$t_{\mathrm{ref}}$ & Reference year for the below-2000\,m term & 2000 & yr & --- \\
+$\sigma_{\mathrm{extra,u}}$, $\sigma_{\mathrm{extra,d}}$ & Noise terms absorbing misfit beyond the reported observational error, 0--700\,m and 700--2000\,m & calibrated & mm & this study \\
+$\rho$ & First-order autoregressive coefficient of the noise terms, shared by both records & calibrated & --- & this study \\
+$\boldsymbol{\phi}$ & Vector of the eight sampled thermosteric parameters & --- & --- & --- \\
+$\mathcal{J}$ & Objective function, twice the negative log-posterior up to a constant & --- & --- & --- \\
+$\mathbf{r}_j$ & Residuals between the demeaned model and record $j$ ($j = \mathrm{u}$: 0--700\,m; $j = \mathrm{d}$: 700--2000\,m) & --- & mm & --- \\
+$\sigma_{j,i}$ & Observational error of point $i$ of record $j$, formal and structural & --- & mm & --- \\
+$\mathbf{C}_j$, $\mathbf{R}_j$ & Residual covariance of record $j$ and the autoregressive correlation of its noise term & --- & mm$^2$, --- & --- \\
+$\mu_{\tau_{\mathrm{u}}}$ & Mean of the normal prior on $\ln\tau_{\mathrm{u}}$ & $\ln 8$ & $\ln$(yr) & \citet{Geoffroy2013} \\
+$s_{\tau_{\mathrm{u}}}$ & Standard deviation of the normal prior on $\ln\tau_{\mathrm{u}}$ & 0.5 & --- & \citet{Geoffroy2013} \\
+$\mu_{\tau_{\mathrm{d}}}$ & Mean of the normal prior on $\ln\tau_{\mathrm{d}}$, from the 16 CMIP5 models & $\ln 133$ & $\ln$(yr) & \citet{Geoffroy2013} \\
+$s_{\tau_{\mathrm{d}}}$ & Standard deviation of the normal prior on $\ln\tau_{\mathrm{d}}$ & 0.47 & --- & \citet{Geoffroy2013} \\
+$s_{m}$ & Standard deviation of the normal prior on $m_{\mathrm{v}}$, mean 1 & 0.19 & --- & \citet{Forster2021,Fox-Kemper2021} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Glaciers}}\\
+$H_{\mathrm{gl}}$ & Cumulative glacier contribution to GMSL & --- & mm & --- \\
+$b_{\mathrm{gl}}$ & Sensitivity of the glacier loss rate to warming & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, prior from \citet{Rounce2023} \\
+$c_{\mathrm{gl}}$ & Glacier loss rate at the 1995--2005 mean GMST & $-b_{\mathrm{gl}}T_{\mathrm{gl,eq}}$ & mm\,yr$^{-1}$ & this study \\
+$T_{\mathrm{gl,eq}}$ & GMST at which the glacier loss rate is zero (1850 balance), relative to 1995--2005 & calibrated, prior $\mathcal{N}(-0.86,\,0.15^2)$ & $^\circ$C & \citet{Roe2021}, this study \\
+$H_{\mathrm{gl},0}$ & Glacier level at the baseline year & calibrated & mm & this study \\
+$\varepsilon_{\mathrm{gl}}$ & Residual of the glacier fit & --- & mm & --- \\
+$\sigma_{\mathrm{gl,extra}}$ & Model-inadequacy term added in quadrature to the annual GlaMBIE uncertainty & calibrated & mm\,yr$^{-1}$ & this study \\
+$\Sigma_{\mathrm{gl}}$ & Covariance matrix of the cumulative glacier record & --- & mm$^2$ & \citet{GlaMBIE2025} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Antarctic Peninsula}}\\
+$\dot{H}_{\mathrm{p}}$ & Rate of the Antarctic Peninsula contribution & --- & mm\,yr$^{-1}$ & --- \\
+$a_{\mathrm{p}}$ & Quadratic sensitivity to warming, set to zero (Section~\ref{s:skill_metrics}) & 0 & mm\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study \\
+$b_{\mathrm{p}}$ & Sensitivity of the Peninsula rate to warming & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study \\
+$c_{\mathrm{p}}$ & Peninsula rate at the 1995--2005 mean GMST & calibrated & mm\,yr$^{-1}$ & this study \\
+$H_{\mathrm{p},0}$ & Peninsula level at the first year of the record (1979) & calibrated & mm & this study \\
+$\sigma_{\mathrm{p,extra}}$ & Model-inadequacy term for annual scatter beyond the reported uncertainty & calibrated & mm\,yr$^{-1}$ & this study \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{East Antarctic Ice Sheet}}\\
+$b_{\mathrm{e}}$ & Sensitivity of the EAIS rate to warming, fitted as a check and not used in the forecast & calibrated & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, prior from \citet{Frieler2015,Ligtenberg2013} \\
+$c_{\mathrm{e}}$ & EAIS rate at the 1995--2005 mean GMST & calibrated & mm\,yr$^{-1}$ & this study \\
+$H_{\mathrm{e},0}$ & EAIS level at the first year of the record & calibrated & mm & this study \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{West Antarctic Ice Sheet}}\\
+$a_{\mathrm{w}}$ & Acceleration of WAIS mass loss in the quadratic-in-time fit & calibrated & mm\,yr$^{-2}$ & this study \\
+$p(\mathrm{S1})$ & Probability assigned to WAIS Scenario 1, the control variable of the scenario mixture & 0.90 slow, 0.10 fast & --- & this study \\
+$\lambda$ & Shape parameter of the skew-normal S2 distribution in log space & 3 & --- & this study, motivated by \citet{Robel2019} \\
+$\beta$ & Exponent of the power law in time followed by the S2 trajectory & median 2, lognormal with log-sd 0.3 & --- & this study \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Surface mass balance}}\\
+$\dot{H}_{\mathrm{smb}}$ & Surface mass balance rate. For Greenland it is expressed as a contribution to sea-level rise & --- & Gt\,yr$^{-1}$ (EAIS), mm\,SLE\,yr$^{-1}$ (Greenland) & --- \\
+$a_{\mathrm{gris}}$ & Quadratic sensitivity of the Greenland SMB contribution to warming & fitted to MAR for each of seven GCMs (Fig.~\ref{fig:greenland_smb_fit}) & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study, from MARv3.12 \\
+$b_{\mathrm{gris}}$ & Linear sensitivity of the Greenland SMB contribution to warming & fitted to MAR for each of seven GCMs (Fig.~\ref{fig:greenland_smb_fit}) & mm\,SLE\,yr$^{-1}$ $^\circ$C$^{-1}$ & this study, from MARv3.12 \\
+$c_{\mathrm{gris}}$ & Greenland SMB contribution at zero GMST anomaly, fitted with the drift state & $-1.06$ [$-1.41$, $-0.75$] & mm\,SLE\,yr$^{-1}$ & this study, from \citet{Mouginot2019} \\
+$s$ & Drift state, the slowly varying departure of observed SMB from the emulator & fitted & Gt\,yr$^{-1}$ & this study, from \citet{Mouginot2019} \\
+$\tau_{\mathrm{s}}$ & Relaxation timescale of the drift state, set by a lognormal prior with 90\% range 5--25~yr & 12 [6, 26] & yr & this study \\
+$\sigma_s$ & Standard deviation of the drift state & 108 [60, 186] & Gt\,yr$^{-1}$ & this study \\
+$\sigma_\varepsilon$ & Standard deviation of year-to-year weather in Greenland SMB & 50 [10, 80] & Gt\,yr$^{-1}$ & this study \\
+$\epsilon_{\mathrm{fb}}$ & Fractional SMB--elevation feedback at the reference simulation, with negative draws set to zero & $0.08 \pm 0.05$ & --- & \citet{Fettweis2013} \\
+$C_T$ & Linear sensitivity of EAIS SMB to GMST, positive for mass gain by accumulation & $60\pm20$ & Gt\,yr$^{-1}$ $^\circ$C$^{-1}$ & \citet{Frieler2015,Ligtenberg2013} \\
+$C_{T^2}$ & Quadratic sensitivity of EAIS SMB, set to zero & 0 & Gt\,yr$^{-1}$ $^\circ$C$^{-2}$ & this study \\
+$\dot{M}_0$ & Baseline EAIS SMB, set to zero because IMBIE-3 shows EAIS near balance & 0 & Gt\,yr$^{-1}$ & \citet{Otosaka2026} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Greenland temperature chain}}\\
+$T_{\mathrm{surface}}^{\mathrm{Gr}}$ & Greenland regional surface temperature anomaly, averaged over the Berkeley Earth land cells in Greenland & --- & $^\circ$C & \citet{Rohde2020} \\
+$\xi$ & Gain of the surface-to-ocean transfer function, the ratio of slow changes in subsurface ocean temperature to slow changes in Greenland surface temperature & fitted, 0.30 [0.16, 0.55] & --- & this study \\
+$\chi$ & Intercept of the surface-to-ocean transfer function & fitted, 0.05 [$-0.08$, 0.26] & $^\circ$C & this study \\
+$\tau_{\mathrm{go}}$ & Response time of the subsurface ocean in the transfer function, weighted by likelihood over whole years from 1 to 20 & fitted, 5 [3, 16] & yr & this study \\
+$\varepsilon_{\mathrm{go}}$ & Zero-mean residual of the transfer function & --- & $^\circ$C & --- \\
+$AA$ & Arctic amplification factor, the ratio of Greenland to global warming, used to convert GMST to Greenland regional temperature for the discharge model & $2.5\pm0.5$ & --- & \citet{Rantanen2022} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Forecast construction}}\\
+$\dot{H}_{\mathrm{forecast}}$ & Blended forecast rate of GMSL rise & --- & mm\,yr$^{-1}$ & --- \\
+$H_{\mathrm{forecast}}$ & Forecast GMSL level & --- & mm & --- \\
+$\dot{H}_{\mathrm{obs}}$ & Rate from the satellite-era quadratic fit to altimetry & --- & mm\,yr$^{-1}$ & \citet{Hamlington2024,Nerem2022} \\
+$\dot{H}_{\mathrm{comp}}$ & Rate of the summed calibrated components & --- & mm\,yr$^{-1}$ & --- \\
+$H_k$ & Ensemble of cumulative contributions of component $k$ & --- & mm & --- \\
+$w$ & Weight blending the observed and component rates & --- & --- & --- \\
+$\Theta$ & Standard logistic function & --- & --- & --- \\
+$t_{\mathrm{r}}$ & Midpoint year of the blend transition & 2035 forecast, 2015 hindcast & yr & this study \\
+$\tau_{\mathrm{r}}$ & Width of the blend transition & 5 & yr & this study \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Diagnostics}}\\
+$\dot{H}$ & Rate of GMSL rise & --- & mm\,yr$^{-1}$ & --- \\
+$\alpha$ & Transient sensitivity of the rate of GMSL rise to warming, $d\dot{H}/dT$ & --- & mm\,yr$^{-1}$ $^\circ$C$^{-1}$ & --- \\
+$R^2$ & Coefficient of determination & --- & --- & --- \\
+$\chi^2/\mathrm{dof}$ & Reduced chi-square, the error-weighted sum of squared residuals per degree of freedom & --- & --- & --- \\
+\end{longtable}
+\endgroup
 
 
 

@@ -14,9 +14,9 @@ calibration and used to test the sum.
 
 This repository holds the code that produces the numbers and figures in
 
-> Minchew, B., Meyer, C., Tiecke, T., Gros, A., White, B., Johnson, L., and
-> Bartholomaus, T. A Data-Driven, Component-Level Projection Framework for
-> 21st-Century Sea-Level Rise. Manuscript in preparation.
+> Minchew, B., Meyer, C., Tiecke, T., Gros, A., White, B., Johnson, L.,
+> Hager, A., and Bartholomaus, T. A Data-Driven, Component-Level Projection
+> Framework for 21st-Century Sea-Level Rise. Manuscript in preparation.
 
 Fig. 1 of the paper is a schematic drawn separately; the code does not produce
 it.
